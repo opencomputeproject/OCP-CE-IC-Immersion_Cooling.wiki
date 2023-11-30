@@ -40,9 +40,9 @@ Please note that all presentation materials, proposals, meeting minutes, and/or 
 ### Workstream leadership
 
 * There are various workstreams within the immersion project with their own respective workstream leaderships. An overview can be found under [Immersion Project and Workstreams](https://www.opencompute.org/wiki/Cooling_Environments/Immersion#Immersion_Project_and_Workstreams)
-* See the orgchart belowon the right side (click to enlarge) for the full overview of all workstreams and responsibilities within the immersion project.
+* See the organization chart below for the full overview of all workstreams and responsibilities within the immersion project.
 
-![](Immersion_Structure_Thumb.jpg "Immersion_Structure_Thumb.jpg")
+![Immersion_Structure](https://github.com/opencomputeproject/OCP-CE-IC-Immersion_Cooling/assets/111308254/da838122-b7a4-4ea4-bb20-da195e8824c0)
 
 ## Activities
 

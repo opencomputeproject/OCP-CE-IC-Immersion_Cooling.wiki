@@ -1,7 +1,5 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/700dc123175cd54f2ed30c04f30d887452c89c72.png" width="125" alt="CE - Immersion project logo" />
 
-[[File:OCP-Open-advanced-cooling-solutions-3x-v1-34.png|right]]
-
 ==Call for Papers: Share Your Insights on Immersion Cooling==
 
 The OCP Immersion Project is inviting industry experts and enthusiasts to share their knowledge and insights on immersion cooling during our community calls. Every two months, one of our community calls will be dedicated to presentations from the industry. 
@@ -30,16 +28,15 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ===Project Leadership===
 
-''ACS Immersion Cooling Sub-project Leads''
+''Cooling Environments - Immersion Cooling Sub-project Leads''
 :[mailto:rolf.brink@ocproject.net - Rolf Brink] (Promersion)
 :[mailto:john.bean@ocproject.net - John Bean] (GRC)
 
-''For Cooling Envitonment Project leadership, please refer to the Cooling Environments Wiki page''
+''For Cooling Environments Project leadership, please refer to the Cooling Environments Wiki page''
 :- [https://www.opencompute.org/wiki/Cooling_Environments Cooling Environments Wiki]
 
 ''Workstream leadership''
 :There are various workstreams within the immersion project with their own respective workstream leaderships. An overview can be found under [https://www.opencompute.org/wiki/Cooling_Environments/Immersion#Immersion_Project_and_Workstreams Immersion Project and Workstreams]
-:See the orgchart on the right side (click to enlarge) for the full overview of all workstreams and responsibilities within the immersion project.
 
 ===Activities===
 The Immersion sub-project enables community driven activities focused on facilitating OCP and industry progression of immersion cooling. Within the Cooling Environments (CE) group, this project also facilitates harmonization among other sub-projects and various other industry platforms.
@@ -103,7 +100,7 @@ The qualification process is as follows:
 |
 '''Project Community call'''
 ||
-'''[[Main Project Call]]'''
+'''<span style="color:blue">Main Project Call</span>'''
 ||
 3rd Tuesday
 ||
@@ -113,20 +110,20 @@ The qualification process is as follows:
 ||
 [https://opencompute-org.zoom.us/j/88631443691?pwd=L3Q0ckNDU1J6ZnAwQ3l3Wjl6cVlmdz09 Zoom link]
 ||
-[mailto:Rolf.Brink@ocproject.net - Rolf Brink](Promersion)<BR>
-[mailto:John.Bean@ocproject.net - John Bean] (GRC)
+[mailto:Rolf.Brink@ocproject.net - Rolf Brink(Promersion)]<BR>
+[mailto:John.Bean@ocproject.net - John Bean (GRC)]
 ||
 [https://www.opencompute.org/projects/immersion Main project page]<br>
 [https://www.opencompute.org/wiki/Cooling_Environments/Immersion Main Project Wiki page]
 ||
-[https://ocp-all.groups.io/g/OCP-ACS-Immersion-Cooling Subscribe to the project mailinglist]<br>
+[https://ocp-all.groups.io/g/CE-Immersion Subscribe to the project mailinglist]<br>
 |-
 |
-'''Fluids and Materials'''
+'''<span style="color:red">NEW!</span> - Immersion Fluids community call'''
 ||
-'''[[Active]]'''
+'''<span style="color:blue">Technical Committee call</span>'''
 ||
-2nd & 4th Tuesday
+2nd Tuesday, uneven month
 ||
 7:00-8:00am PT<BR>
 16:00-17:00 CET<BR>
@@ -134,168 +131,100 @@ The qualification process is as follows:
 ||
 [https://opencompute-org.zoom.us/j/82804399864?pwd=VjJvcUNzUjJ3dXduZzlFUjdlclNQdz09 Zoom link]
 ||
-[mailto:punith.shivaprasad@ocproject.net - Punith Shivaprasad](Shell)<BR>
-[mailto:peter.cooper@ocproject.net - Peter Cooper](Submer)
+[mailto:Peter.Cooper@ocproject.net - Peter Cooper (Submer)]<BR>
 ||
-[https://www.opencompute.org/documents/ocp-base-specification-for-immersion-fluids-20221201-pdf OCP Immersion Fluid Base Specification]<br>
-[https://www.opencompute.org/documents/material-compatibility-in-immersion-cooling-document-version-1-0-nov-28-2022-1-pdf Material Compatibility in Immersion Cooling whitepaper]
+[https://www.opencompute.org/projects/immersion Main project page]<br>
+[https://www.opencompute.org/wiki/Cooling_Environments/Immersion Main Project Wiki page]
 ||
-[https://ocp-all.groups.io/g/CE-Immersion-Fluids-and-Materials Subscribe to the workstream mailinglist]<br>
+[https://ocp-all.groups.io/g/CE-Immersion-Fluids Subscribe to the committee mailinglist]<br>
 |-
+
 |
-'''Immersion Requirements'''
+'''<span style="color:red">NEW!</span> - Immersion Solutions community call'''
 ||
-'''[[Active]]'''
+'''<span style="color:blue">Technical Committee call</span>'''
 ||
-3rd Wednesday
-||
-8:00-9:00am PT<BR>
-17:00-18:00 CET<BR>
-23:00-00:00 CST
-||
-[https://opencompute-org.zoom.us/j/84225022419?pwd=T3VDdkRicENmWjZ6V1VEeFRBaUJ2Zz09 Zoom link]
-||
-[mailto:amy.short@ocproject.net - Amy Short] (Denvr Dataworks)<BR>
-[mailto:rick.margerison@ocproject.net - Rick Margerison] (Rosseau Group)
-||
-[https://www.opencompute.org/documents/ocp-acs-immersion-requirements-rev-2-v1-00-pdf Immersion Requirements rev2 (PDF)]<BR>
-[https://drive.google.com/u/0/uc?id=1-fiOnNdiMOryaSt1g_mKPMOa8CfijZn7&export=download Immersion Requirements rev2 (DOCX)]<BR>
-[https://drive.google.com/u/0/uc?id=1-XnBAa8uDcvrPQkoEaxnBGHFysUln52z&export=download Immersion qualification checklist (XLSX)]<BR>
-[https://www.opencompute.org/documents/ocp-acs-immersion-requirements-specification-1-pdf Immersion Requirements rev1 (PDF) - Legacy]
-||
-[https://ocp-all.groups.io/g/CE-Immersion-Requirements Subscribe to the workstream mailinglist]<br>
-|-
-|
-'''Immersion Cooling Challenges'''
-||
-'''[[Active]]'''
-||
-2nd Wednesday
+2nd Tuesday, even month
 ||
 7:00-8:00am PT<BR>
 16:00-17:00 CET<BR>
 22:00-23:00 CST
 ||
-[https://opencompute-org.zoom.us/j/85076361852?pwd=OXV2TEZFV2dRb1NyZFFWdEdBL0VqUT09 Zoom link]
+[https://opencompute-org.zoom.us/j/89018136199?pwd=iyeT3oKUgyb4T8elRTizAtp2dhKHG4.1 Zoom link]
 ||
-[mailto:Raul.Alvarez@OCProject.net - Raul Alvarez] (Independent)
+[mailto:Amy.Short@ocproject.net - Amy Short (Denvr Dataworks)]<BR>
 ||
-[https://docs.google.com/document/d/1jT-cuLNrzxjDH0iYwhyqcHlRl8GvOQO2pS1A4sIl-iM/edit?usp=sharing Workstream definition]
+[https://www.opencompute.org/projects/immersion Main project page]<br>
+[https://www.opencompute.org/wiki/Cooling_Environments/Immersion Main Project Wiki page]
 ||
-[https://ocp-all.groups.io/g/CE-Immersion-Hurdles Subscribe to the workstream mailinglist]<br>
+[https://ocp-all.groups.io/g/CE-Immersion-Solutions Subscribe to the committee mailinglist]<br>
 |-
 
 |
-'''Power Distribution in Immersion'''
+'''<span style="color:red">NEW!</span> - Immersion Reliability community call'''
 ||
-'''[[Active]]'''
+'''<span style="color:blue">Technical Committee call</span>'''
 ||
-1st Tuesday
+1st Tuesday, even month
 ||
 7:00-8:00am PT<BR>
 16:00-17:00 CET<BR>
 22:00-23:00 CST
 ||
-[https://opencompute-org.zoom.us/j/81173541240?pwd=WVMrRGxVRnFtVnJlei84ME1oWk9wUT09 Zoom link]
+[https://opencompute-org.zoom.us/j/83306826415?pwd=pepCaRXzlnw7P8RsYblhgtaQhbutcX.1 Zoom link]
 ||
-[mailto:oriol.chavanel@ocproject.net - Oriol Chavanel] (Submer)<BR>
-[mailto:kevin.gero@ocproject.net - Kevin Gero] (Murata)
+[mailto:Samantha.Yates@ocproject.net - Samantha Yates (Intel)]<BR>
 ||
-[https://docs.google.com/document/d/11QKxt4962lOQQN0c3RHi-MARA8L9p5pQ8OeFhQW3TfI/edit?usp=sharing Workstream definition]<BR>
-[https://docs.google.com/document/d/1tlhkystXFOA2yQ2VAmZWj2OVXtbuuKMq/edit?usp=sharing&ouid=112870723958111541709&rtpof=true&sd=true Design Requirements Document]
+[https://www.opencompute.org/projects/immersion Main project page]<br>
+[https://www.opencompute.org/wiki/Cooling_Environments/Immersion Main Project Wiki page]
 ||
-[https://ocp-all.groups.io/g/CE-Immersion-Power-Distribution Subscribe to the workstream mailinglist]<br>
-
+[https://ocp-all.groups.io/g/CE-Immersion-Reliability Subscribe to the committee mailinglist]<br>
 |-
 
 |
-'''Hardware Management for Liquid Cooling'''
+'''<span style="color:red">NEW!</span> - Immersion ITE community call'''
 ||
-'''[[Active]]'''
+'''<span style="color:blue">Technical Committee call</span>'''
 ||
-1st and 3rd Wednesday
+1st Tuesday, uneven month
 ||
 7:00-8:00am PT<BR>
 16:00-17:00 CET<BR>
 22:00-23:00 CST
 ||
-[https://opencompute-org.zoom.us/j/82871827247?pwd=bFRsVWxHdTZiS1hVL1ZUZWFleC9XZz09 Zoom link]
+[https://opencompute-org.zoom.us/j/86567916952?pwd=mdDkqG2sdPzG3Piu2b33hz3GiNGFQ8.1 Zoom link]
 ||
-[mailto:Mick.Jones@OCProject.net - Mick Jones] (Vertiv)
+[mailto:Austin.Hipes@ocproject.net - Austin Hipes (Unicom Engineering)]<BR>
 ||
-[https://docs.google.com/document/d/1Wdx6vQo-Zxci4e9IFgDlW48HN09FDWgQXnh-SnZHRRY/edit?usp=sharing Workstream definition]
+[https://www.opencompute.org/projects/immersion Main project page]<br>
+[https://www.opencompute.org/wiki/Cooling_Environments/Immersion Main Project Wiki page]
 ||
-[https://ocp-all.groups.io/g/OCP-HWmgt-Liquid-Cooling Subscribe to the workstream mailinglist]<br>
+[https://ocp-all.groups.io/g/CE-Immersion-ITE Subscribe to the committee mailinglist]<br>
 |-
 
 |
-'''Signal Integrity'''
+'''<span style="color:red">NEW!</span> -Fluids-Fluid Cleaning Guidelines'''
 ||
-'''[[Active]]'''
+'''<span style="color:blue">Incubation</span>'''
 ||
-1st Monday
+TBD
 ||
-8:00-9:00am PT<BR>
-17:00-18:00 CET<BR>
-23:00-00:00 CST
+TBD
 ||
-[https://opencompute-org.zoom.us/j/89122397904?pwd=dlR2d3ExNEd1cERRMVJLZVk5S0QyQT09 Zoom link]
+[https://opencompute-org.zoom.us/j/83274841267?pwd=NeHYlcgwZvMoflYuk3qqblekZuY3Ol.1 Zoom link]
 ||
-[mailto:Kai.Wang@ocproject.net - Kai Wang] (Intel)<BR>
-[mailto:Andy.Young@ocproject.net - Andy Young] (Asperitas)
+[mailto:Peter.Cooper@ocproject.net -Peter Cooper (Submer)]
+
 ||
-[https://docs.google.com/document/d/1tzlQwEUPSolbXPHlR47AQy29VHfkTZZDBfWE8dX3ApQ/edit?usp=sharing Workstream definition]<br>
-[https://drive.google.com/drive/folders/1y83kfOKyrBQ8LE4ZXyx9rAi72tvwawhR?usp=sharing Workstream sessions]
+
 ||
-[https://ocp-all.groups.io/g/CE-Immersion-SI Subscribe to the workstream mailinglist]<br>
+[https://ocp-all.groups.io/g/CE-Immersion-Fluids-Cleaning Subscribe to the workstream mailinglist]<br>
 |-
 
 |
-'''TCO Modelling for Immersion'''
+'''Fluids-Fluid Lifecycle Management'''
 ||
-'''[[Active]]'''
-||
-2nd and 4th Wednesday
-||
-7:00-8:00am PT<BR>
-16:00-17:00 CET<BR>
-22:00-23:00 CST
-||
-[https://opencompute-org.zoom.us/j/89733044690?pwd=S0xzb1hLRzFiMHVzN2x1bm0wVEo1QT09 Zoom link]
-||
-[mailto:Allison.Boen@ocproject.net - Allison Boen] (Independent)<BR>
-[mailto:Eduard.Roytman@ocproject.net - Eduard Roytman] (Intel)
-||
-[https://docs.google.com/document/d/1OU9RiL-vOIWCGN8k746Q4cW9FHPh7b79Hrd7T-3soeE/edit?usp=sharing Workstream definition]
-||
-[https://ocp-all.groups.io/g/CE-Immersion-TCO Subscribe to the workstream mailinglist]<br>
-|-
-
-|
-'''Warranty Guidelines for Immersion Cooled IT equipment'''
-||
-'''[[Active]]'''
-||
-1st Wednesday
-||
-8:00-9:00am PT<BR>
-17:00-18:00 CET<BR>
-23:00-00:00 CST
-||
-[https://opencompute-org.zoom.us/j/82757015804?pwd=eVp1VDdMVTJsMFhjQXZZaGdWMkdmQT09 Zoom link]
-||
-[mailto:Rich.Lappenbusch@ocproject.net - Rich Lappenbusch] (SuperMicro)
-||
-[https://docs.google.com/document/d/1ErbEfvZUiCG0NYithJR11tDFyCqBWjcrEr1J7vGwImI/edit?usp=sharing Workstream definition]
-||
-[https://ocp-all.groups.io/g/CE-Immersion-Warranty Subscribe to the workstream mailinglist]<br>
-
-|-
-
-|
-'''Immersion Fluid Lifecycle Management'''
-||
-'''[[Active]]'''
+'''<span style="color:blue">Active</span>'''
 ||
 3rd Wednesday
 ||
@@ -305,8 +234,8 @@ The qualification process is as follows:
 ||
 [https://opencompute-org.zoom.us/j/82541266696?pwd=czFGVGFUVnd4RHhCRHhEanNOVkdPUT09 Zoom link]
 ||
-[mailto:Kris.Fletcher@ocproject.net - Kris Fletcher] (BP)<BR>
-[mailto:Brandon.Marshall@ocproject.net - Brandon Marshall] (Chemours)
+[mailto:Kris.Fletcher@ocproject.net - Kris Fletcher (BP)]<BR>
+[mailto:Brandon.Marshall@ocproject.net - Brandon Marshall (Chemours)]
 ||
 [https://docs.google.com/document/d/16eZ1RDSibmoz8ORrekjGoDiqFFEYG0Ob Workstream definition]
 ||
@@ -314,110 +243,399 @@ The qualification process is as follows:
 |-
 
 |
+'''<span style="color:red">NEW!</span> -Fluids-Oxidation Methodology'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/85096514577?pwd=X8q15wfbkXvy3dokaP4pZtaKsYokox.1 Zoom link]
+||
+[mailto:Spencer.Kerns@ocproject.net -Spencer Kerns (Chevron Phillips Chemical)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Fluids-Oxidation Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -Solutions-FMEA'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/83669478895?pwd=wPX5RPmMnQJaAyQiPSuaCxw1rwrVQt.1 Zoom link]
+||
+[mailto:Amy.Short@ocproject.net -Amy Short (Denvr Dataworks)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-FMEA Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''Solutions - Hardware Management for Liquid Cooling'''
+||
+'''<span style="color:blue">Active</span>'''
+||
+1st and 3rd Wednesday
+||
+7:00-8:00am PT<BR>
+16:00-17:00 CET<BR>
+22:00-23:00 CST
+||
+[https://opencompute-org.zoom.us/j/82871827247?pwd=bFRsVWxHdTZiS1hVL1ZUZWFleC9XZz09 Zoom link]
+||
+[mailto:Mick.Jones@OCProject.net - Mick Jones (Vertiv)]
+||
+[https://docs.google.com/document/d/1Wdx6vQo-Zxci4e9IFgDlW48HN09FDWgQXnh-SnZHRRY/edit?usp=sharing Workstream definition]
+||
+[https://ocp-all.groups.io/g/OCP-HWmgt-Liquid-Cooling Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''Solutions-Immersion Requirements'''
+||
+'''<span style="color:blue">Active</span>'''
+||
+3rd Wednesday
+||
+8:00-9:00am PT<BR>
+17:00-18:00 CET<BR>
+23:00-00:00 CST
+||
+[https://opencompute-org.zoom.us/j/84225022419?pwd=T3VDdkRicENmWjZ6V1VEeFRBaUJ2Zz09 Zoom link]
+||
+[mailto:amy.short@ocproject.net - Amy Short (Denvr Dataworks)]<BR>
+[mailto:rick.margerison@ocproject.net - Rick Margerison (Rosseau Group)]
+||
+[https://www.opencompute.org/documents/ocp-acs-immersion-requirements-rev-2-v1-00-pdf Immersion Requirements rev2 (PDF)]<BR>
+[https://drive.google.com/u/0/uc?id=1-fiOnNdiMOryaSt1g_mKPMOa8CfijZn7&export=download Immersion Requirements rev2 (DOCX)]<BR>
+[https://drive.google.com/u/0/uc?id=1-XnBAa8uDcvrPQkoEaxnBGHFysUln52z&export=download Immersion qualification checklist (XLSX)]<BR>
+[https://www.opencompute.org/documents/ocp-acs-immersion-requirements-specification-1-pdf Immersion Requirements rev1 (PDF) - Legacy]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Requirements Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''Solutions-Power Distribution'''
+||
+'''<span style="color:blue">Active</span>'''
+||
+1st Tuesday
+||
+7:00-8:00am PT<BR>
+16:00-17:00 CET<BR>
+22:00-23:00 CST
+||
+[https://opencompute-org.zoom.us/j/81173541240?pwd=WVMrRGxVRnFtVnJlei84ME1oWk9wUT09 Zoom link]
+||
+[mailto:oriol.chavanel@ocproject.net - Oriol Chavanel (Submer)]<BR>
+[mailto:kevin.gero@ocproject.net - Kevin Gero (Murata)]
+||
+[https://docs.google.com/document/d/11QKxt4962lOQQN0c3RHi-MARA8L9p5pQ8OeFhQW3TfI/edit?usp=sharing Workstream definition]<BR>
+[https://docs.google.com/document/d/1tlhkystXFOA2yQ2VAmZWj2OVXtbuuKMq/edit?usp=sharing&ouid=112870723958111541709&rtpof=true&sd=true Design Requirements Document]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Power-Distribution Subscribe to the workstream mailinglist]<br>
+
+|-
+
+|
+'''Solutions-TCO'''
+||
+'''<span style="color:blue">Active</span>'''
+||
+2nd and 4th Wednesday
+||
+7:00-8:00am PT<BR>
+16:00-17:00 CET<BR>
+22:00-23:00 CST
+||
+[https://opencompute-org.zoom.us/j/89733044690?pwd=S0xzb1hLRzFiMHVzN2x1bm0wVEo1QT09 Zoom link]
+||
+[mailto:Andy.Young@ocproject.net - Andy Young (Asperitas)]<BR>
+[mailto:Eduard.Roytman@ocproject.net - Eduard Roytman (Independent)]
+||
+[https://docs.google.com/document/d/1OU9RiL-vOIWCGN8k746Q4cW9FHPh7b79Hrd7T-3soeE/edit?usp=sharing Workstream definition]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-TCO Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -Reliability-Component Compatibility'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/89297401782?pwd=P2WcJFr4wUAgKeannavYcNV6cOx8ep.1 Zoom link]
+||
+[mailto:Samantha.Yates@ocproject.net -Samantha Yates (Intel)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Comp-Compatibility Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -Reliability-Component Thermochemical Reliability'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/86867754709?pwd=6Bg24iwycR5k7X9bvvh618XpY0qD7E.1 Zoom link]
+||
+[mailto:Samantha.Yates@ocproject.net -Samantha Yates (Intel)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Comp-Thermochemical Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -Reliability-Material Compatibility'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/86568396873?pwd=SnZEY0lvY2lHQXZMZWxxU1pqQ1loZz09 Zoom link]
+||
+[mailto:Samantha.Yates@ocproject.net -Samantha Yates (Intel)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Mat-Comp Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -Reliability-Server Thermochemical Reliability'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/81238803509?pwd=AqGiZoUQcNWvsSMetiNSxx20zWV1Dn.1 Zoom link]
+||
+[mailto:Samantha.Yates@ocproject.net -Samantha Yates (Intel)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Server-Thermochemical Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''<span style="color:red">NEW!</span> -ITE-Advanced Cooling Techniques'''
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+[https://opencompute-org.zoom.us/j/86970673230?pwd=j20Uv1lgFxF3eBiF7acyPXUDRAcTDx.1 Zoom link]
+||
+[mailto:Austin.Hipes@ocproject.net -Austin Hipes (Unicom Engineering)]
+
+||
+
+||
+[https://ocp-all.groups.io/g/CE-Immersion-ITE-AdvCooling Subscribe to the workstream mailinglist]<br>
+|-
+
+
+|
+'''<span style="color:red">NEW!</span> -ITE-Design Guidelines for ITE'''
+
+||
+'''<span style="color:blue">Incubation</span>'''
+||
+TBD
+||
+TBD
+||
+N/A
+[https://opencompute-org.zoom.us/j/81197805908?pwd=a3JLuyytZOc9xrpjsdQrZJL35LYnzT.1 Zoom link]
+||
+[mailto:Austin.Hipes@ocproject.net -Austin Hipes (Unicom Engineering)]
+||
+[https://www.opencompute.org/documents/design-guidelines-for-immersion-cooled-it-equipment-revision-1-01-pdf Design Guidelines for Immersion-Cooled IT Equipment]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-ITE-Design Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''ITE-Signal Integrity'''
+
+||
+'''<span style="color:blue">Active</span>'''
+||
+1st Monday
+||
+8:00-9:00am PT<BR>
+17:00-18:00 CET<BR>
+23:00-00:00 CST
+||
+[https://opencompute-org.zoom.us/j/89122397904?pwd=dlR2d3ExNEd1cERRMVJLZVk5S0QyQT09 Zoom link]
+||
+[mailto:Austin.Hipes@ocproject.net -Austin Hipes (Unicom Engineering)]<BR>
+[mailto:Kai.Wang@ocproject.net -Kai Wang (Intel)]
+
+||
+[https://docs.google.com/document/d/1tzlQwEUPSolbXPHlR47AQy29VHfkTZZDBfWE8dX3ApQ/edit?usp=sharing Workstream definition]<br>
+[https://drive.google.com/drive/folders/1y83kfOKyrBQ8LE4ZXyx9rAi72tvwawhR?usp=sharing Workstream sessions]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-SI Subscribe to the workstream mailinglist]<br>
+|-
+
+|
+'''Immersion Component Validation'''
+||
+'''Inactive'''
+||
+TBD
+||
+TBD
+||
+Invitation only
+||
+||
+||
+|-
+|
+'''Warranty Guidelines for Immersion Cooled IT equipment'''
+||
+'''Inactive'''
+||
+
+||
+
+||
+||
+[mailto:Rich.Lappenbusch@ocproject.net - Rich Lappenbusch (SuperMicro)]
+||
+[https://docs.google.com/document/d/1ErbEfvZUiCG0NYithJR11tDFyCqBWjcrEr1J7vGwImI/edit?usp=sharing Workstream definition]
+||
+[https://ocp-all.groups.io/g/CE-Immersion-Warranty Subscribe to the workstream mailinglist]<br>
+|-
+|
 '''OAI collaboration'''
 ||
-'''[[Active]]'''
+'''Inactive'''
 ||
-4th Wednesday
 ||
-8:00-8:30am PT<BR>
-17:00-17:30 CET<BR>
-23:00-23:30 CST
 ||
 Invitation only
 ||
 [mailto:rolf.brink@ocproject.net - Rolf Brink] (Promersion)<BR>
-[mailto:chengchen@fb.com - Cheng Chen] (Meta)
 ||
 ||
-[mailto:Rolf.Brink@ocproject.net;%20ChengChen@meta.com?subject=Joining%20OAI%20Collaboration&body=Hi,%20I%20would%20like%20to%20join%20this%20community.%20Can%20you%20please%20add%20me%20to%20your%20invitations? Request to join]
+|-
 
-|-
-|
-'''Immersion Component Validation'''
-||
-'''[[Active]]'''
-||
-TBD
-||
-TBD
-||
-Invitation only
-||
-[mailto:Peter.Liu@ocproject.net - Peter Liu] (FormericaOE)
-||
-||
-[mailto:Peter.Liu@ocproject.net?subject=Joining%20Component%20Validation&body=Hi,%20I%20would%20like%20to%20join%20this%20community.%20Can%20you%20please%20add%20me%20to%20your%20invitations? Request to join]
 
-|-
-|
-'''Design Guidelines for Immersion-Cooled IT Equipment'''
-||
-'''Inactive'''
-||
-N/A
-||
-N/A
-||
-N/A
-||
-[mailto:rolf.brink@promersion.com - Rolf Brink] (Promersion)
-||
-[https://www.opencompute.org/documents/design-guidelines-for-immersion-cooled-it-equipment-revision-1-01-pdf Design Guidelines for Immersion-Cooled IT Equipment]
-|-
 
 |}
 
 ==Previous meetings==
-===Recordings From Past Calls===
 
-'''Community presentations'''<br>
+===Community presentations===
 [https://drive.google.com/drive/folders/1hkpM6z4Th4ShWqvlPWhY6O-ciWiPrNMv?usp=sharing All community debrief presentations can be found here]
+
+===2024 call recordings===
 
 {| class="wikitable"
 |+ Calls overview
 |-
 !Month/year!!Community calls!!Fluids and Materials!!Hardware Management!!Power Distribution!!Immersion Hurdles!!Immersion Requirements!!TCO Modelling!!Warranty Guidelines!!Signal Integrity!!Fluid Lifecycle
 |-
-<!-- COPY THE FOLLOWING LINES TO ADD A MONTH TO THE TABLE tag -->
-|<!-- Enter "month, year" here tag -->
-||<!-- Community call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Fluids and Materials call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Hardware Management call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
-||<!-- Fluid Lifecycle call links below this line, separate multiple links with "<BR>" tag -->
+
+|August 2024
+||[https://www.youtube.com/watch?v=ZkIotK4ZSwk Aug 20, 2024]
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+|-
+|July 2024
+||[https://www.youtube.com/watch?v=lNAd4hXJaj0 Jul 16, 2024]
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
+||&nbsp;
 |-
 |June 2024
 ||<!-- Community call links below this line, separate multiple links with "<BR>" tag -->
 [https://www.youtube.com/watch?v=Oce2w5sKqPI Jun 18, 2024]
 ||<!-- Fluids and Materials call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Hardware Management call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Fluid Lifecycle call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 |-
 |May 2024
 ||<!-- Community call links below this line, separate multiple links with "<BR>" tag -->
 [https://www.youtube.com/watch?v=qH22FVfzi6g May 21, 2024]
 ||<!-- Fluids and Materials call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Hardware Management call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/play/GRIvWlloUJcvkFWw2Zn7bn2Ww3ARRcp4ZgkSwFYAUPulT-_9V2zPj0_7grdgr6b-YcmS7wsmxHtB1yKq.P2rnHeHrNMkwuwam?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=KVB6vQ4uJf_-dRM76dfhw8LPf6BOAvCb&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2FaTvscOqUDVngb42EE3Qg7HHTMwT10DjVsjGMffaNw1k2K4Zi6exyIR6Li2rQ43EV.0lMzj0OmkUrGBZe2%3Fpwd%3DKVB6vQ4uJf_-dRM76dfhw8LPf6BOAvCb May 7th, 2024]
 ||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Fluid Lifecycle call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 |-
 |Apr 2024
 ||<!-- Community call links below this line, separate multiple links with "<BR>" tag -->
@@ -426,11 +644,15 @@ N/A
 ||<!-- Hardware Management call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/PUHS28ssFtjUSwtuELlB-zZPfiMLc_L4vaL8T88Pymkm5pjfmD67F-D02lPQQosz.d18QayUtQ-gssggE Apr 3rd, 2024]
 ||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/_MIV6SgVBv2xP04Icx8z4jL3Z0JXHSvuQGwydku6Y3ANYI44fm_VvdVaLVl4P7Sp.ojSI4hcAWRDr3Hld Apr 10th, 2024]
 ||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/Nd65GIcnKcvmo8V3ivAtFnj8ZZxyK0eD82gG3Je1lPNf8pupesef0fjNVADUPlnI.pZYLm9oEkGOfnPj5 Apr 15th, 2024] <BR> [https://opencompute-org.zoom.us/rec/share/CqKKGLqLbdzUKoVdA7iSnekGHeTho4gUZrxxc2EdKjAzb2PuoVXGXObL2VKHH8E-.naZccxqmc1CVGuMK Apr 1st, 2024]
 ||<!-- Fluid Lifecycle call links below this line, separate multiple links with "<BR>" tag -->
@@ -467,9 +689,11 @@ N/A
 ||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/Xot8jq4cvT0RiWFKV4FV6VWXUxdAfz7LvKMX2YUKKkkE04Jr0oCCJlsZXIzodNbZ.SEnxJWoUlniX0c0A Feb 6th, 2024]
 ||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/YbfHiaB_AHQRGa32AgZn0686q5TwxnXSg1OOJ6JzsevEoepjkQkiQ8Gl3-fe4edO.10Q15yzgD550WuYC Feb 21st, 2024]
 ||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/tJt4pkpGAr_yev98bdIeV959F2jGz_ytw87g9trRydZVPDYeJlO3YxQMqTtaCOK3.yNGijeQRwPiDi962 Feb 7th, 2024]
 ||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
@@ -479,15 +703,19 @@ N/A
 |-
 |Jan, 2024
 ||<!-- Community call links below this line, separate multiple links with "<BR>" tag --> [https://www.youtube.com/watch?v=eitcvglDgYk Jan 16, 2024]
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Fluids and Materials call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/play/qeNIBPfZ9juITZcu5WLryZq0GVpCL4IMxIREAH5R02QYah-7Ww_Np6aAlVHJ0vvwr2abTzx5bKG-FQw1.bO7qkc02o_FCfnO5?canPlayFromShare=true&from=recording_mg&continueMode=true&pwd=YGN3TrtAPnowr6cT-TbUPrXNHSJ55fhE&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2F3SdlixVfSkfIopTT7zuhVxNh4iAFkHlcZzpFztfv0aw9_7wrVbbPim9q3UFNkQwZ.Zcu3DWaTr26zzUOw%3Fpwd%3DYGN3TrtAPnowr6cT-TbUPrXNHSJ55fhE Jan 17th, 2024]
 ||<!-- Hardware Management call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Power Distribution call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Immersion Hurdles call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/play/Y984JpaCehKFCUG3aVLwVujDhvnGnrW_0dZX_mgz4lXA49NQAV61moTl7O8w3gtn7Ogso3ouZ3VTYqZa.cXQ2SOvoToG6F0yZ?canPlayFromShare=true&from=recording_mg&continueMode=true&pwd=y69QleCmsuFENJabpKSSCFnZ_zQMm-UC&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2Fku9GfS_OIOPr6-LzoRIKTBtDOpxTL9175OPcoFWW8Fa5ouwrWKwtXzoGq0RhUr55.CLTPG-lgNHPYCTf4%3Fpwd%3Dy69QleCmsuFENJabpKSSCFnZ_zQMm-UC Jan 17th, 2024]
 ||<!-- Immersion Requirements call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/play/JGQSI-91fdbGHrj_tU5Ma8NiCUVoEAWTU_OLNrs2tNbWonIQYwRa5X1FOgCXY3eCtvcdsazLDBBTQ3pv.kWmE6ns-49zs-95_?canPlayFromShare=true&from=recording_mg&continueMode=true&pwd=M2pzEhjc7Nsecs79wP7lIRqZTjbmONxa&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2FkNCMeMT2tRfQoCOhEaNrk4AGRixLeA31iJidfzXxC4iAgec_p5123-mhR_Pf4j9G.vafM2oDQY_W6tw5H%3Fpwd%3DM2pzEhjc7Nsecs79wP7lIRqZTjbmONxa&autoplay=true&startTime=1705507553000 Jan 17th, 2024]
 ||<!-- TCO Modelling call links below this line, separate multiple links with "<BR>" tag -->
+[https://drive.google.com/drive/folders/1Gzbb8bhrwfSss5LnV7JqVGE2gvXfwabo New repository]
 ||<!-- Warranty Guidelines call links below this line, separate multiple links with "<BR>" tag -->
 [https://opencompute-org.zoom.us/rec/share/qS98KFlN4HgMTHfiPwxn1j6vPZgFOPc2BpT9h7Y0-kLsFOylgIF5B2TUhZhM-cLO.4qvUlNoZaUdPtbBx Jan 3rd, 2024]
 ||<!-- Signal Integrity call links below this line, separate multiple links with "<BR>" tag -->
